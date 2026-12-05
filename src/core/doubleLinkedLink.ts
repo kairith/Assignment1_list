@@ -39,6 +39,16 @@ export class DoublyLinkedList<T> {
     return this._size > 0 ? this.tail.prev : null;
   }
 
+    
+    protected findNode(predicate: (value: T) => boolean): DoublyNode<T> | null {
+    let current = this.head.next;
+    while (current && current !== this.tail) {
+        if (predicate(current.value)) return current;
+        current = current.next;
+    }
+    return null;
+    }
+
   toArray(): T[] {
     const result: T[] = [];
     let current = this.head.next;

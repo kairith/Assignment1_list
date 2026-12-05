@@ -1,8 +1,7 @@
 // import BrowserHistoryComponent from './components/browserHistory'
-
 // import ActivityFeedPage from "./pages/activityFeed";
-import BrowserHistoryPage from "./pages/BrowserHistoryPage";
-
+// import BrowserHistoryPage from "./pages/BrowserHistoryPage";
+import InfiniteImageScrollingPage from "./pages/InfiniteImageScrollingPage";
 // import InfiniteImageScrolling from "./pages/infiniteImageScrolling";
 
 export default function App() {
@@ -13,7 +12,8 @@ export default function App() {
       {/* <InfiniteImageScrolling /> */}
       {/* <ActivityFeedPage /> */}
       {/* <LRUCachePage /> */}
-      <BrowserHistoryPage />
+      {/* <BrowserHistoryPage /> */}
+      <InfiniteImageScrollingPage />
     </main>
   )
 }

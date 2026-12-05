@@ -31,8 +31,6 @@ export class BrowserHistory implements INavigable<PageVisit> {
   }
 
   
-
-  
 goNext(): PageVisit | null {
   if (this.current?.next) {
     this.current = this.current.next;

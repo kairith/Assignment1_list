@@ -1,6 +1,7 @@
 // import BrowserHistoryComponent from './components/browserHistory'
 
-import ActivityFeedPage from "./pages/activityFeed";
+// import ActivityFeedPage from "./pages/activityFeed";
+import BrowserHistoryPage from "./pages/BrowserHistoryPage";
 
 // import InfiniteImageScrolling from "./pages/infiniteImageScrolling";
 
@@ -10,8 +11,9 @@ export default function App() {
       <h1>List Assignment</h1>
       {/* <BrowserHistoryComponent /> */}
       {/* <InfiniteImageScrolling /> */}
-      <ActivityFeedPage />
+      {/* <ActivityFeedPage /> */}
       {/* <LRUCachePage /> */}
+      <BrowserHistoryPage />
     </main>
   )
 }
